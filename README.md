@@ -1,65 +1,37 @@
 <div align="center">
 
-<!-- 🐱 自包含 SVG 横幅（纯 SVG，不依赖外部图床） -->
-<img src="https://raw.githubusercontent.com/jiang-2007/jiang-2007/main/assets/nyan.svg" alt="Nyan Cat banner" width="700"/>
+# Jiang / quiet systems
 
-<br/><br/>
+**Computer science student building useful software with a human pulse.**
 
-<h3>你好，我是 Jiang 👋</h3>
+<a href="https://jiang-2007.github.io/jiang-2007/">Open the interactive studio →</a>
 
-<sub>Computer Science undergrad · building LLM agent harnesses, RAG pipelines and deep learning from scratch</sub>
+<br><br>
 
-</div>
-
----
-
-## 🐾 关于我
-
-- 🎓 计算机科学在读，关注 **大模型应用 / Agent 编排 / 深度学习** 方向
-- 🔭 当前在做：一个模型无关的 **agent harness** —— ReAct 循环、工具注册、可插拔 provider、流式回复、子智能体路由、本地向量与 TF-IDF 检索、会话轨迹与策略守卫
-- 🧰 常用栈：`Python` `C++` `NumPy / PyTorch` `LangChain` `Git` `Linux`
-- 🌱 在学：多智能体路由、检索增强生成（RAG）、本地模型部署与量化
-- 📌 另外在玩：AI 辅助视频叙事、校园效率工具、AIGC 内容生产
-
-## 🚀 精选项目
-
-### [agent-harness-kit](https://github.com/jiang-2007/agent-harness-kit)
-A model-agnostic **LLM agent harness**: ReAct loop, tool registry, pluggable providers, streaming replies, parallel sub-agent routing and aggregation, local vector and TF-IDF retrieval, structured trace, session persistence and policy guards. Standard-library core, offline mock provider, unit-tested.
-
-`agent-framework` `llm` `agent-orchestration` `tool-calling` `multi-agent` `rag` `orchestration` `python`
-
-### [focus-guardian](https://github.com/jiang-2007/focus-guardian)
-纯本地的 Windows 生产力工具：记录电脑使用习惯，主动拦截干扰，保护专注时间。
-
-## 🧰 技术栈
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C1C1C?style=flat-square&logo=langchain&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## 📊 GitHub 数据
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jiang-2007&show_icons=true&theme=synthwave&title_color=FF69B4&icon_color=FF69B4"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiang-2007&layout=compact&theme=synthwave&title_color=FF69B4"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jiang-2007&theme=synthwave&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4"/>
+<img src="https://img.shields.io/badge/FOCUS_GUARDIAN-local%20attention%20tool-8be6dc?style=flat-square&labelColor=08111b" alt="Focus Guardian">
+<img src="https://img.shields.io/badge/DEVDAYBOOK-developer%20work%20journal-b9a7ff?style=flat-square&labelColor=08111b" alt="DevDaybook">
 
 </div>
 
 ---
 
-<div align="center">
+I care about software that gives people more agency over their time and context. My projects are deliberately local-first: the useful parts should keep working even when the network is gone.
 
-### 🌟 欢迎路过，欢迎交流 🌟
+## Selected work
 
-<sub>Powered by Nyan Cat · <a href="https://github.com/jiang-2007/agent-harness-kit">agent-harness-kit</a></sub>
+| Project | What it does |
+| --- | --- |
+| [DevDaybook](https://github.com/jiang-2007/devdaybook) | Turns lightweight activity events and local Git history into a daily developer work journal. |
+| [Focus Guardian](https://github.com/jiang-2007/focus-guardian) | Tracks computer use locally and protects focus time with intentional interruption. |
 
-</div>
+## Principles
+
+- **Own the context.** Tools should make the person more capable, not more dependent on a service.
+- **Make it legible.** The interface should shorten the distance between a signal and the next sensible action.
+- **Leave room.** Privacy, calm motion, and considered defaults are features.
+
+## Stack
+
+`Python` `SQLite` `Windows` `Git` `local-first UX` `open source`
+
+<p align="center"><sub>Choose a mood, click the page, and watch the studio respond.</sub></p>
